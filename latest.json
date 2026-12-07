@@ -1,0 +1,35 @@
+{
+  "version": "1.5.1",
+  "mod": "0.1.55",
+  "page": "https://l1nkar.su/#download",
+  "notes": [
+    "Importing your premium account from the Minecraft Launcher works with the newest Minecraft Launcher: one quick Microsoft sign-in, then L1nKar remembers you",
+    "No more \"sign-in has expired\" message for accounts that are signed in to the Minecraft Launcher",
+    "The friends phone is now held in your real Minecraft hand as a 3D phone, with its screen right on it",
+    "New Wardrobe with free Christmas cosmetics: 3 hats, 3 scarves and a cape, with a live 3D preview (other L1nKar players see them too)",
+    "Remade emotes: smoother animations with music notes, hearts and sparkles, plus 6 new ones (Point, Laugh, Think, Victory, Robot, Snooze)",
+    "Go AFK and your character sits down for a snooze, with AFK by your name for other L1nKar players",
+    "A notification when you start playing: what's new, available updates and the keys to know",
+    "Fixed slider knobs, clipped section titles, list highlights, the emote wheel layout and more visual polish"
+  ],
+  "downloads": {
+    "mac": {
+      "file": "L1nKar-Client-Reborn-1.5.1-arm64.dmg",
+      "url": "https://github.com/gamermikhail1-eng/l1nkar-client/releases/download/v1.5.1/L1nKar-Client-Reborn-1.5.1-arm64.dmg",
+      "size": 413102141,
+      "sha256": "077b4f590f383e350c72370d1dc7e0700a44d3cb846de761584de6aeebefc438"
+    },
+    "win": {
+      "file": "L1nKar-Client-Reborn-1.5.1-win-x64-Setup.exe",
+      "url": "https://github.com/gamermikhail1-eng/l1nkar-client/releases/download/v1.5.1/L1nKar-Client-Reborn-1.5.1-win-x64-Setup.exe",
+      "size": 385793632,
+      "sha256": "2f49930e7098201ef9262de370ff9d4aff32a34ef5bc413923aa198a16e53868"
+    },
+    "winPortable": {
+      "file": "L1nKar-Client-Reborn-1.5.1-win-x64-Portable.exe",
+      "url": "https://github.com/gamermikhail1-eng/l1nkar-client/releases/download/v1.5.1/L1nKar-Client-Reborn-1.5.1-win-x64-Portable.exe",
+      "size": 214885846,
+      "sha256": "73434ee97d378edeed0c19bfac5806bfdb1c10f89a104f8d3542e6146ee8ca53"
+    }
+  }
+}

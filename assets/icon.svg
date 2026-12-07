@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="92" y1="70" x2="900" y2="980" gradientUnits="userSpaceOnUse"><stop stop-color="#1e3765"/><stop offset=".55" stop-color="#101b35"/><stop offset="1" stop-color="#090f20"/></linearGradient>
+    <linearGradient id="blue" x1="290" y1="240" x2="740" y2="795" gradientUnits="userSpaceOnUse"><stop stop-color="#a8d8ff"/><stop offset=".5" stop-color="#4f9eff"/><stop offset="1" stop-color="#2865df"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="32"/></filter>
+  </defs>
+  <rect x="24" y="24" width="976" height="976" rx="230" fill="url(#bg)" stroke="#84bfff" stroke-opacity=".25" stroke-width="12"/>
+  <path d="M130 710 892 335M125 810 881 435" stroke="#71adff" stroke-opacity=".08" stroke-width="3"/>
+  <path d="M238 272v510h405" fill="none" stroke="#4f9eff" stroke-opacity=".40" stroke-width="112" stroke-linecap="square" filter="url(#glow)"/>
+  <path d="M265 250v502h390" fill="none" stroke="url(#blue)" stroke-width="90" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M715 255v500" stroke="url(#blue)" stroke-width="88" stroke-linecap="square"/>
+  <path d="M665 255h100" stroke="#d8edff" stroke-width="25" stroke-linecap="square" opacity=".9"/>
+  <rect x="744" y="728" width="58" height="58" rx="9" fill="#f04f70"/>
+</svg>
