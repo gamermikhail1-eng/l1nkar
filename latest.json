@@ -1,121 +1,119 @@
 {
-  "version": "1.6.0",
-  "mod": "0.1.57",
+  "version": "1.6.2",
+  "mod": "0.1.59",
   "page": "https://l1nkar.su/#download",
   "notes": [
-    "New glass look: clear, liquid-glass buttons and menus, with sharp, smooth text everywhere",
-    "A new L1nKar startup animation replaces the Mojang loading screen",
-    "Hold B and click blocks to mark a whole area as one waypoint (drag to paint, Shift+click fills a box)",
-    "Waypoints now only show in the world or server they were made in",
-    "The friends phone comes out in your off hand with a smooth pull-out animation",
-    "Update right from the game: press Esc, click Update now, and Minecraft restarts with the new client",
-    "Replay Mod's Pause and Stop recording buttons now sit in the pause menu; soft motion blur is on by default",
-    "Fixes: names showing as boxes next to the L1nKar badge, phone screen on the wrong side, other mods' menus turning black"
+    "Clean new look: flat, simple menus and buttons replace the liquid glass",
+    "Pick your menus in Style: Client (L1nKar menus), Vanilla (pure Minecraft) or Vanilla+ (Minecraft menus with L1nKar buttons)",
+    "Menus fade in smoothly; turn it off with Menu animations",
+    "The phone screen now stays on the phone, even with aspect-ratio mods",
+    "New gold OWNER badge with a crown",
+    "Friends now need a premium Minecraft account"
   ],
   "downloads": {
     "mac": {
-      "file": "L1nKar-Client-Reborn-1.6.0-arm64.dmg",
-      "url": "https://github.com/gamermikhail1-eng/l1nkar-client/releases/download/v1.6.0/L1nKar-Client-Reborn-1.6.0-arm64.dmg",
-      "size": 421538384,
-      "sha256": "c1b1fd063757fee34c59bbeb94563314a578da1f26c56405b0bfd98060868372"
+      "file": "L1nKar-Client-Reborn-1.6.2-arm64.dmg",
+      "url": "https://github.com/gamermikhail1-eng/l1nkar-client/releases/download/v1.6.2/L1nKar-Client-Reborn-1.6.2-arm64.dmg",
+      "size": 421619948,
+      "sha256": "21e0a1354dc9139b006b8fceb752a06c9eeaf62180d131961bc7c589e18018da"
     },
     "win": {
-      "file": "L1nKar-Client-Reborn-1.6.0-win-x64-Setup.exe",
-      "url": "https://github.com/gamermikhail1-eng/l1nkar-client/releases/download/v1.6.0/L1nKar-Client-Reborn-1.6.0-win-x64-Setup.exe",
-      "size": 394122658,
-      "sha256": "a0dda46af9da2c7af8028b0b25d02f757c40e254d9fca2df3eecb4ee88c7272c"
+      "file": "L1nKar-Client-Reborn-1.6.2-win-x64-Setup.exe",
+      "url": "https://github.com/gamermikhail1-eng/l1nkar-client/releases/download/v1.6.2/L1nKar-Client-Reborn-1.6.2-win-x64-Setup.exe",
+      "size": 394235344,
+      "sha256": "eaa3a3d25b46c4e83ead095f29067a6c1b01330e913421b3d58c13bd28e4394e"
     },
     "winPortable": {
-      "file": "L1nKar-Client-Reborn-1.6.0-win-x64-Portable.exe",
-      "url": "https://github.com/gamermikhail1-eng/l1nkar-client/releases/download/v1.6.0/L1nKar-Client-Reborn-1.6.0-win-x64-Portable.exe",
-      "size": 223053974,
-      "sha256": "fdb8aa210c95e324722e2bceedcf56c5dcb7a536b848ffe54bd5bdb9d4c15c44"
+      "file": "L1nKar-Client-Reborn-1.6.2-win-x64-Portable.exe",
+      "url": "https://github.com/gamermikhail1-eng/l1nkar-client/releases/download/v1.6.2/L1nKar-Client-Reborn-1.6.2-win-x64-Portable.exe",
+      "size": 223074034,
+      "sha256": "6a802dc20ea9a7d980c86d3a21518a52ad29b6972a423a9e45fea986ff593914"
     }
   },
   "modJars": {
     "1.16.5": {
-      "file": "l1nkar-client-0.1.57-mc1.16.5.jar",
-      "url": "https://github.com/gamermikhail1-eng/l1nkar-client/releases/download/v1.6.0/l1nkar-client-0.1.57-mc1.16.5.jar",
-      "size": 14745924,
-      "sha256": "7d7ef91541c1b1bf844fea9d834c90e6e08f303adc25389b9d612cc1abdebbe3"
+      "file": "l1nkar-client-0.1.59-mc1.16.5.jar",
+      "url": "https://github.com/gamermikhail1-eng/l1nkar-client/releases/download/v1.6.2/l1nkar-client-0.1.59-mc1.16.5.jar",
+      "size": 14754179,
+      "sha256": "c417a7dd696d86dd4872b0c1e261da425a027c87e99d16cb0ec37e783f2fce17"
     },
     "1.17.1": {
-      "file": "l1nkar-client-0.1.57-mc1.17.1.jar",
-      "url": "https://github.com/gamermikhail1-eng/l1nkar-client/releases/download/v1.6.0/l1nkar-client-0.1.57-mc1.17.1.jar",
-      "size": 15675809,
-      "sha256": "c654205a9c41797ab783a404ed9ee345c78ee7d3567a5fd4cb35d066b5939d3d"
+      "file": "l1nkar-client-0.1.59-mc1.17.1.jar",
+      "url": "https://github.com/gamermikhail1-eng/l1nkar-client/releases/download/v1.6.2/l1nkar-client-0.1.59-mc1.17.1.jar",
+      "size": 15684073,
+      "sha256": "a060f2f407c30f8754beb039b71c6e4037f48bb53481c323ffe142addf7ba818"
     },
     "1.18.2": {
-      "file": "l1nkar-client-0.1.57-mc1.18.2.jar",
-      "url": "https://github.com/gamermikhail1-eng/l1nkar-client/releases/download/v1.6.0/l1nkar-client-0.1.57-mc1.18.2.jar",
-      "size": 16186976,
-      "sha256": "d2132a42608dd3c96e3feaad5bcc669ee4560fe46fbaa4cd529b5cbfb1f6cb7f"
+      "file": "l1nkar-client-0.1.59-mc1.18.2.jar",
+      "url": "https://github.com/gamermikhail1-eng/l1nkar-client/releases/download/v1.6.2/l1nkar-client-0.1.59-mc1.18.2.jar",
+      "size": 16195223,
+      "sha256": "78854393e6c844f3a5b919ddaaf6e72831060b07df37dd60d0dfdb1259aa8600"
     },
     "1.19.2": {
-      "file": "l1nkar-client-0.1.57-mc1.19.2.jar",
-      "url": "https://github.com/gamermikhail1-eng/l1nkar-client/releases/download/v1.6.0/l1nkar-client-0.1.57-mc1.19.2.jar",
-      "size": 16937219,
-      "sha256": "ab526142f7c2910249b9c36ed60272938899d9e47fdee64d9442c5eab98207eb"
+      "file": "l1nkar-client-0.1.59-mc1.19.2.jar",
+      "url": "https://github.com/gamermikhail1-eng/l1nkar-client/releases/download/v1.6.2/l1nkar-client-0.1.59-mc1.19.2.jar",
+      "size": 16945496,
+      "sha256": "4d36060613ba7df01de1875c89c12c5bab8714192fbcb7650d424db3fa90d148"
     },
     "1.19.4": {
-      "file": "l1nkar-client-0.1.57-mc1.19.4.jar",
-      "url": "https://github.com/gamermikhail1-eng/l1nkar-client/releases/download/v1.6.0/l1nkar-client-0.1.57-mc1.19.4.jar",
-      "size": 16205412,
-      "sha256": "03b6af7fb96e55cb5a37ec343173e3c64d65ab67605e2e9a60e077576521811e"
+      "file": "l1nkar-client-0.1.59-mc1.19.4.jar",
+      "url": "https://github.com/gamermikhail1-eng/l1nkar-client/releases/download/v1.6.2/l1nkar-client-0.1.59-mc1.19.4.jar",
+      "size": 16213691,
+      "sha256": "0f5b30bada0a36a0c1c42d474ac99939c7f794da5e9bfeeb2fa2a39f528bb3ed"
     },
     "1.20.1": {
-      "file": "l1nkar-client-0.1.57-mc1.20.1.jar",
-      "url": "https://github.com/gamermikhail1-eng/l1nkar-client/releases/download/v1.6.0/l1nkar-client-0.1.57-mc1.20.1.jar",
-      "size": 16574853,
-      "sha256": "6f358e6bca609d8cb3869a768a5cc5114f7adffd11e381b4e2ff5a74ab9d39ce"
+      "file": "l1nkar-client-0.1.59-mc1.20.1.jar",
+      "url": "https://github.com/gamermikhail1-eng/l1nkar-client/releases/download/v1.6.2/l1nkar-client-0.1.59-mc1.20.1.jar",
+      "size": 16583119,
+      "sha256": "f291c008a7eaacbf36866041d7ac5c11af6fefe8194e65ff98f5b2b4bd02cdc7"
     },
     "1.20.4": {
-      "file": "l1nkar-client-0.1.57-mc1.20.4.jar",
-      "url": "https://github.com/gamermikhail1-eng/l1nkar-client/releases/download/v1.6.0/l1nkar-client-0.1.57-mc1.20.4.jar",
-      "size": 16362948,
-      "sha256": "14eb3bc4be4a553d7dd64a105c8cf698f7ac36f20a07b2a17f5d8659331768b6"
+      "file": "l1nkar-client-0.1.59-mc1.20.4.jar",
+      "url": "https://github.com/gamermikhail1-eng/l1nkar-client/releases/download/v1.6.2/l1nkar-client-0.1.59-mc1.20.4.jar",
+      "size": 16371223,
+      "sha256": "0dbd0efb473d8255fa5c1d9e1726b3b21407fff75043a23470d12a6fbdc5c901"
     },
     "1.20.6": {
-      "file": "l1nkar-client-0.1.57-mc1.20.6.jar",
-      "url": "https://github.com/gamermikhail1-eng/l1nkar-client/releases/download/v1.6.0/l1nkar-client-0.1.57-mc1.20.6.jar",
-      "size": 15240244,
-      "sha256": "9d9c33d5d9cdd48eaddc5f1359c034079eda94d6dc1d72dcd5ffe19ad14e0420"
+      "file": "l1nkar-client-0.1.59-mc1.20.6.jar",
+      "url": "https://github.com/gamermikhail1-eng/l1nkar-client/releases/download/v1.6.2/l1nkar-client-0.1.59-mc1.20.6.jar",
+      "size": 15248525,
+      "sha256": "b1839b8eb5b058b057fcd5368fb0348fca4e46574117beb3c3295751d9f6e358"
     },
     "1.21.1": {
-      "file": "l1nkar-client-0.1.57-mc1.21.1.jar",
-      "url": "https://github.com/gamermikhail1-eng/l1nkar-client/releases/download/v1.6.0/l1nkar-client-0.1.57-mc1.21.1.jar",
-      "size": 20839975,
-      "sha256": "495244e916ab3e991c86c81564e52dbdf16c91f72e68ab8f9b95c4b625290fbb"
+      "file": "l1nkar-client-0.1.59-mc1.21.1.jar",
+      "url": "https://github.com/gamermikhail1-eng/l1nkar-client/releases/download/v1.6.2/l1nkar-client-0.1.59-mc1.21.1.jar",
+      "size": 20848238,
+      "sha256": "d39a1d4849817f538be0454b911688ab0559814f016c3b5e868a20c83461f2f1"
     },
     "1.21.10": {
-      "file": "l1nkar-client-0.1.57-mc1.21.10.jar",
-      "url": "https://github.com/gamermikhail1-eng/l1nkar-client/releases/download/v1.6.0/l1nkar-client-0.1.57-mc1.21.10.jar",
-      "size": 21202052,
-      "sha256": "618829878aac751cfda83c733078121537f203751e7801673e47ca402bab3bfc"
+      "file": "l1nkar-client-0.1.59-mc1.21.10.jar",
+      "url": "https://github.com/gamermikhail1-eng/l1nkar-client/releases/download/v1.6.2/l1nkar-client-0.1.59-mc1.21.10.jar",
+      "size": 21210294,
+      "sha256": "c46322fc3ce79952cfb03697df005b9c28528a48abc7d42d8711de6a8098c40e"
     },
     "1.21.11": {
-      "file": "l1nkar-client-0.1.57-mc1.21.11.jar",
-      "url": "https://github.com/gamermikhail1-eng/l1nkar-client/releases/download/v1.6.0/l1nkar-client-0.1.57-mc1.21.11.jar",
-      "size": 29845832,
-      "sha256": "e10873fa14623199c990e886bc3c6842f11df456c7784ae96b7db1c0812ed218"
+      "file": "l1nkar-client-0.1.59-mc1.21.11.jar",
+      "url": "https://github.com/gamermikhail1-eng/l1nkar-client/releases/download/v1.6.2/l1nkar-client-0.1.59-mc1.21.11.jar",
+      "size": 29855463,
+      "sha256": "1c412da76f73d43e24e413851687f58e94e3d568f69f54039e2281a8786c2cb1"
     },
     "1.21.4": {
-      "file": "l1nkar-client-0.1.57-mc1.21.4.jar",
-      "url": "https://github.com/gamermikhail1-eng/l1nkar-client/releases/download/v1.6.0/l1nkar-client-0.1.57-mc1.21.4.jar",
-      "size": 20831498,
-      "sha256": "5d4f77b54cb45dde8b3761db2b8700d08ce8d5b14b982ed7a39a01fc28551b50"
+      "file": "l1nkar-client-0.1.59-mc1.21.4.jar",
+      "url": "https://github.com/gamermikhail1-eng/l1nkar-client/releases/download/v1.6.2/l1nkar-client-0.1.59-mc1.21.4.jar",
+      "size": 20839762,
+      "sha256": "df4052e2ac8fb3acd55bd7d630123aa372408699be9200fdcb713a376cda2579"
     },
     "1.21.5": {
-      "file": "l1nkar-client-0.1.57-mc1.21.5.jar",
-      "url": "https://github.com/gamermikhail1-eng/l1nkar-client/releases/download/v1.6.0/l1nkar-client-0.1.57-mc1.21.5.jar",
-      "size": 20726935,
-      "sha256": "5bc97efcffdf9e3c5d3f1c1afb6d59c5de9d28ab7fe91087d096b9246ae780c7"
+      "file": "l1nkar-client-0.1.59-mc1.21.5.jar",
+      "url": "https://github.com/gamermikhail1-eng/l1nkar-client/releases/download/v1.6.2/l1nkar-client-0.1.59-mc1.21.5.jar",
+      "size": 20735200,
+      "sha256": "f5f972763524b4352a4823a7d31b8b692f55133e37e6c6de2d34d0b679e4cc5c"
     },
     "1.21.8": {
-      "file": "l1nkar-client-0.1.57-mc1.21.8.jar",
-      "url": "https://github.com/gamermikhail1-eng/l1nkar-client/releases/download/v1.6.0/l1nkar-client-0.1.57-mc1.21.8.jar",
-      "size": 21139030,
-      "sha256": "a8e93d81356d423e66b2f2b20ab5ce11606783d46edd1dab8661ba3c6a1fac28"
+      "file": "l1nkar-client-0.1.59-mc1.21.8.jar",
+      "url": "https://github.com/gamermikhail1-eng/l1nkar-client/releases/download/v1.6.2/l1nkar-client-0.1.59-mc1.21.8.jar",
+      "size": 21147293,
+      "sha256": "ff053ba3c88c6952d8cb0c0a7e47d90560cb1f12ba9382fe92634f85d21732aa"
     }
   }
 }
